@@ -1,16 +1,23 @@
-## Hi there 👋
+# ¡Hola! Soy Cristian 👋
 
-<!--
-**htmlcris/htmlcris** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+He sido un entusiasta de la tecnología desde hace años y actualmente curso el cuarto año de Ingeniería de Software. Mi enfoque principal es el desarrollo de soluciones eficientes, desde sitios web para pequeñas empresas hasta sistemas de gestión complejos.
 
-Here are some ideas to get you started:
+## 🚀 Sobre mí
+* 🎓 **Estudiante de Ingeniería de Software:** Apasionado por la arquitectura de sistemas y la optimización de código.
+* 💻 **Desarrollador Freelance:** Con experiencia en la creación de presencia digital para negocios locales.
+* 🎮 **Gaming & Logic:** Entusiasta de la lógica detrás de los videojuegos y el desarrollo de bots.
+* 🛠️ **Maker por naturaleza:** Me gusta trabajar con electrónica digital y microcontroladores como Arduino.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ✨ Mis Cualidades
+* **Aprendizaje Acelerado:** Capacidad para dominar nuevas herramientas y lenguajes en tiempos reducidos.
+* **Resolución Analítica:** Enfoque detallado para depurar y optimizar procesos técnicos.
+* **Compromiso con la Calidad:** Enfocado en entregar código limpio y mantenible.
+
+## 🛠️ Tecnologías y Herramientas
+A continuación, se presentan las tecnologías que manejo con mayor fluidez:
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,html,js,cs,css,py,mysql&theme=dark" />
+  </a>
+</p>
