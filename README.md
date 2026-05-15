@@ -1,4 +1,4 @@
-# ¡Hola! Soy Cristian 👋
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=82D1F7&center=true&width=435&lines=Bienvenido!+Me+llamo+Cristian)](https://git.io/typing-svg)
 
 He sido un entusiasta de la tecnología desde hace años y actualmente curso el cuarto año de Ingeniería de Software. Mi enfoque principal es el desarrollo de soluciones eficientes, desde sitios web para pequeñas empresas hasta sistemas de gestión complejos.
 
@@ -14,8 +14,6 @@ He sido un entusiasta de la tecnología desde hace años y actualmente curso el 
 * **Compromiso con la Calidad:** Enfocado en entregar código limpio y mantenible.
 
 ## 🛠️ Tecnologías y Herramientas
-A continuación, se presentan las tecnologías que manejo con mayor fluidez:
-
 <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=java,html,js,cs,css,py,mysql&theme=dark" />
