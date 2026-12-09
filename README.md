@@ -16,6 +16,6 @@ He sido un entusiasta de la tecnología desde hace años y actualmente curso el 
 ## 🛠️ Tecnologías y Herramientas
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,html,js,cs,css,py,mysql&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=java,html,js,cs,css,py,mysql,github,postgres&theme=dark" />
   </a>
 </p>
